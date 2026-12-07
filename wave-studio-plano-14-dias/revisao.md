@@ -9,6 +9,8 @@
 
 ## Inconsistências para corrigir antes de mandar às ferramentas
 
+> Status: todas as 6 corrigidas no briefing e no manifesto.
+
 1. **Peça 6 usa `#WaveStudio`**, que não está na lista de hashtags permitidas (seção 3). Tirar a hashtag ou acrescentá-la à lista.
 2. **CTA de humor/bastidor** (seção 3): "Salva para lembrar… e manda para quem vive de câmera" pede duas ações e contradiz a regra de "CTA único". A peça 2 já usa só "Manda para quem vive atrás da câmera.", então vale atualizar o modelo.
 3. **Peça 5 tem `cta: null`**, mas o campo é obrigatório. Isso é intencional (sem venda), mas deixe explícito, por exemplo com "sem CTA: crédito dos envolvidos", para a ferramenta não tratar como erro.

@@ -57,7 +57,8 @@
         "eventos",
         "contratantes de Três Pontas e região"
       ],
-      "status": "aguardando_material_e_aprovacao"
+      "status": "aguardando_material_e_aprovacao",
+      "slides": 7
     },
     {
       "cta": "Manda para quem vive atrás da câmera.",
@@ -139,7 +140,8 @@
         "organizadores de eventos",
         "contratantes de eventos"
       ],
-      "status": "aguardando_material_e_aprovacao"
+      "status": "aguardando_material_e_aprovacao",
+      "gancho_alternativo": "Seu cliente precisa ver isso"
     },
     {
       "cta": "Salva para usar no próximo vídeo.",
@@ -154,7 +156,7 @@
         "#VideoParaEmpresas",
         "#ProdutoraAudiovisual",
         "#TresPontas",
-        "#Bastidores"
+        "#SulDeMinas"
       ],
       "id": "2026-12-15_tres-erros-video-empresa",
       "material_necessario": [
@@ -176,7 +178,8 @@
         "social media locais",
         "organizadores de eventos"
       ],
-      "status": "aguardando_material_e_aprovacao"
+      "status": "aguardando_material_e_aprovacao",
+      "slides": 7
     },
     {
       "cta": null,
@@ -218,7 +221,8 @@
         "artistas",
         "possíveis parceiros"
       ],
-      "status": "aguardando_material_e_aprovacao"
+      "status": "aguardando_material_e_aprovacao",
+      "cta_observacao": "Sem CTA de propósito: peça autoral, fecha com crédito discreto dos envolvidos."
     },
     {
       "cta": "Quer tirar uma ideia do papel? Orçamento pelo link da bio.",
@@ -230,7 +234,6 @@
       "formato": "carrossel",
       "gancho": "O que a Wave Studio faz",
       "hashtags": [
-        "#WaveStudio",
         "#ProdutoraAudiovisual",
         "#TresPontas",
         "#VideoParaEmpresas",
@@ -258,7 +261,8 @@
         "eventos",
         "indicações locais"
       ],
-      "status": "aguardando_material_e_aprovacao"
+      "status": "aguardando_material_e_aprovacao",
+      "slides": 6
     }
   ],
   "periodo": {

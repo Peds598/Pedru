@@ -116,7 +116,7 @@ CTA preferencial para peças comerciais:
 
 CTA preferencial para bastidor/humor:
 
-> Salva para lembrar na próxima gravação e manda para quem vive de câmera.
+> Manda para quem vive atrás da câmera.
 
 Não usar dois CTAs concorrentes na mesma peça.
 
@@ -288,7 +288,7 @@ Cadência: terça, quinta e sábado. Datas no fuso America/Sao_Paulo. Horário e
 - Objetivo: transformar repertório em motivo para pedir orçamento.
 - Público: empresas locais, organizadores e contratantes de eventos.
 - Material necessário: 5 a 8 takes curtos de um trabalho, com bastidor e resultado. Priorizar empresa, comércio, serviço ou evento com permissão de uso confirmada.
-- Gancho de tela: **“Seu cliente precisa ver isso”**. Só usar se a frase fizer sentido para o material; alternativa: **“Vídeo para empresa, sem parecer anúncio genérico”**.
+- Gancho de tela: **“Vídeo para empresa, sem parecer anúncio genérico”**. Alternativa, só se fizer sentido para o material: **“Seu cliente precisa ver isso”**.
 - Roteiro:
   - 0 a 2s: melhor resultado visual + gancho.
   - 2 a 7s: bastidor de captação/direção.
@@ -322,7 +322,7 @@ Cadência: terça, quinta e sábado. Datas no fuso America/Sao_Paulo. Horário e
   - “Antes de gravar, vale revisar três coisas: abertura, ideia principal e próximo passo.”
   - “São detalhes simples, mas mudam a forma como o cliente entende sua empresa.”
   - “Salva para usar no próximo vídeo.”
-- Hashtags: #VideoParaEmpresas #ProdutoraAudiovisual #TresPontas #Bastidores.
+- Hashtags: #VideoParaEmpresas #ProdutoraAudiovisual #TresPontas #SulDeMinas.
 - Métricas principais: **Saves**, **Shares**, **Profile Visits**.
 
 ### Peça 5 — Quinta, 17 de dezembro de 2026
@@ -364,7 +364,7 @@ Cadência: terça, quinta e sábado. Datas no fuso America/Sao_Paulo. Horário e
   - “Wave Studio é a minha produtora audiovisual em Três Pontas.”
   - “Eu trabalho com vídeos para empresas e eventos, unindo direção criativa, captação, edição, criatividade e tecnologia.”
   - “Se você tem um projeto, uma empresa ou um evento para mostrar, o orçamento começa pelo link da bio.”
-- Hashtags: #WaveStudio #ProdutoraAudiovisual #TresPontas #VideoParaEmpresas #CoberturaDeEventos.
+- Hashtags: #ProdutoraAudiovisual #TresPontas #VideoParaEmpresas #CoberturaDeEventos.
 - Métricas principais: **Profile Visits**, **Bio link taps**, **Contact button taps**, **Shares**.
 
 ## 8. Prompt pronto para a ferramenta de carrosséis e imagens
@@ -443,7 +443,9 @@ Cada peça deve ter um manifesto neste formato, para a ferramenta não depender 
 }
 ```
 
-Campos obrigatórios para toda peça: `id`, `data_planejada`, `formato`, `pilar`, `objetivo`, `publico`, `gancho`, `material_necessario`, `cta`, `hashtags`, `metricas_principais`, `status` e `publicar_sem_autorizacao`.
+Campos obrigatórios para toda peça: `id`, `data_planejada`, `formato`, `pilar`, `objetivo`, `publico`, `gancho`, `material_necessario`, `cta`, `hashtags`, `metricas_principais`, `status` e `publicar_sem_autorizacao`. Carrosséis também levam `slides`.
+
+`cta` pode ser `null` só quando a peça não tem CTA de propósito (peça autoral); nesse caso, explicar em `cta_observacao`. `gancho_alternativo` é opcional.
 
 ## 12. Checklist de aprovação
 
