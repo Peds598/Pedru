@@ -1,0 +1,269 @@
+{
+  "fuso_horario": "America/Sao_Paulo",
+  "identidade_visual_teste": {
+    "cores": {
+      "ambar_cta": "#FFB020",
+      "azul_wave": "#2E7CF6",
+      "ciano_luz": "#59D7FF",
+      "cinza_apoio": "#B8BDC7",
+      "off_white": "#F5F2EA",
+      "preto_azulado": "#0A0C0F",
+      "superficie_escura": "#14181F",
+      "texto_sobre_ambar": "#111111"
+    },
+    "fontes": {
+      "apoio_e_legendas": "Inter Medium/SemiBold",
+      "titulos": "Archivo ExtraBold ou Archivo Black"
+    },
+    "observacao": "Direção proposta para o teste. Logo, fonte ou paleta oficial fornecidos por Pedro substituem esta proposta."
+  },
+  "instagram": "@wave.studiobr",
+  "marca": "Wave Studio",
+  "pecas": [
+    {
+      "cta": "Quer um vídeo assim para sua empresa ou evento? Orçamento pelo link da bio.",
+      "data_planejada": "2026-12-08",
+      "dimensoes_px": [
+        1080,
+        1350
+      ],
+      "formato": "carrossel",
+      "gancho": "O que ninguém vê antes do vídeo ficar pronto",
+      "hashtags": [
+        "#TresPontas",
+        "#ProdutoraAudiovisual",
+        "#Bastidores",
+        "#CoberturaDeEventos"
+      ],
+      "id": "2026-12-08_bastidores-prova",
+      "material_necessario": [
+        "6 a 10 fotos ou frames de trabalho recente",
+        "bastidor",
+        "Pedro trabalhando",
+        "detalhe técnico",
+        "resultado final"
+      ],
+      "metricas_principais": [
+        "Saves",
+        "Shares",
+        "Profile Visits",
+        "Bio link taps"
+      ],
+      "objetivo": "mostrar direção criativa em trabalho real",
+      "pilar": "prova_comercial",
+      "publicar_sem_autorizacao": false,
+      "publico": [
+        "empresas locais",
+        "eventos",
+        "contratantes de Três Pontas e região"
+      ],
+      "status": "aguardando_material_e_aprovacao"
+    },
+    {
+      "cta": "Manda para quem vive atrás da câmera.",
+      "data_planejada": "2026-12-10",
+      "dimensoes_px": [
+        1080,
+        1920
+      ],
+      "duracao_alvo_segundos": [
+        12,
+        20
+      ],
+      "formato": "reel",
+      "gancho": "Só mais um take",
+      "hashtags": [
+        "#Videomaker",
+        "#Bastidores",
+        "#TresPontas"
+      ],
+      "id": "2026-12-10_so-mais-um-take",
+      "material_necessario": [
+        "take real de bastidor",
+        "ajustes de luz, áudio ou equipamento",
+        "momento final engraçado ou real"
+      ],
+      "metricas_principais": [
+        "Views",
+        "Shares",
+        "Follows"
+      ],
+      "objetivo": "gerar descoberta e identificação com videomakers e audiência local",
+      "pilar": "humor_identidade",
+      "publicar_sem_autorizacao": false,
+      "publico": [
+        "videomakers",
+        "criadores",
+        "audiência local jovem"
+      ],
+      "status": "aguardando_material_e_aprovacao"
+    },
+    {
+      "cta": "Orçamento pelo link da bio.",
+      "data_planejada": "2026-12-12",
+      "dimensoes_px": [
+        1080,
+        1920
+      ],
+      "duracao_alvo_segundos": [
+        18,
+        30
+      ],
+      "formato": "reel",
+      "gancho": "Vídeo para empresa, sem parecer anúncio genérico",
+      "hashtags": [
+        "#VideoParaEmpresas",
+        "#ProdutoraAudiovisual",
+        "#TresPontas",
+        "#SulDeMinas"
+      ],
+      "id": "2026-12-12_prova-empresa-evento",
+      "material_necessario": [
+        "5 a 8 takes curtos",
+        "bastidor de captação ou direção",
+        "três resultados visuais",
+        "detalhe humano, de produto ou de serviço",
+        "permissão de uso confirmada"
+      ],
+      "metricas_principais": [
+        "Bio link taps",
+        "Contact button taps",
+        "Profile Visits",
+        "Follows"
+      ],
+      "objetivo": "transformar repertório em motivo para pedir orçamento",
+      "pilar": "oferta_comercial",
+      "publicar_sem_autorizacao": false,
+      "publico": [
+        "empresas locais",
+        "organizadores de eventos",
+        "contratantes de eventos"
+      ],
+      "status": "aguardando_material_e_aprovacao"
+    },
+    {
+      "cta": "Salva para usar no próximo vídeo.",
+      "data_planejada": "2026-12-15",
+      "dimensoes_px": [
+        1080,
+        1350
+      ],
+      "formato": "carrossel",
+      "gancho": "3 erros que enfraquecem o vídeo da sua empresa",
+      "hashtags": [
+        "#VideoParaEmpresas",
+        "#ProdutoraAudiovisual",
+        "#TresPontas",
+        "#Bastidores"
+      ],
+      "id": "2026-12-15_tres-erros-video-empresa",
+      "material_necessario": [
+        "frames de trabalhos reais",
+        "exemplos de abertura forte",
+        "exemplos de ideia principal",
+        "exemplo de fechamento com próximo passo"
+      ],
+      "metricas_principais": [
+        "Saves",
+        "Shares",
+        "Profile Visits"
+      ],
+      "objetivo": "ensinar quem contrata vídeo e gerar saves",
+      "pilar": "autoridade_pratica",
+      "publicar_sem_autorizacao": false,
+      "publico": [
+        "donos de empresas",
+        "social media locais",
+        "organizadores de eventos"
+      ],
+      "status": "aguardando_material_e_aprovacao"
+    },
+    {
+      "cta": null,
+      "data_planejada": "2026-12-17",
+      "dimensoes_px": [
+        1080,
+        1920
+      ],
+      "duracao_alvo_segundos": [
+        20,
+        35
+      ],
+      "formato": "reel",
+      "gancho": "Uma cena, uma luz, uma decisão",
+      "hashtags": [
+        "#ProdutoraAudiovisual",
+        "#Bastidores",
+        "#TresPontas"
+      ],
+      "id": "2026-12-17_autoral-colaboracao",
+      "material_necessario": [
+        "takes autorais ou de colaboração",
+        "frame inicial forte",
+        "clímax visual ou musical",
+        "créditos e permissões confirmados"
+      ],
+      "metricas_principais": [
+        "Views",
+        "Shares",
+        "Saves",
+        "Follows"
+      ],
+      "objetivo": "usar repertório autoral ou colaboração para descoberta sem forçar venda",
+      "pilar": "autoral_descoberta",
+      "publicar_sem_autorizacao": false,
+      "publico": [
+        "audiência criativa",
+        "músicos",
+        "artistas",
+        "possíveis parceiros"
+      ],
+      "status": "aguardando_material_e_aprovacao"
+    },
+    {
+      "cta": "Quer tirar uma ideia do papel? Orçamento pelo link da bio.",
+      "data_planejada": "2026-12-19",
+      "dimensoes_px": [
+        1080,
+        1350
+      ],
+      "formato": "carrossel",
+      "gancho": "O que a Wave Studio faz",
+      "hashtags": [
+        "#WaveStudio",
+        "#ProdutoraAudiovisual",
+        "#TresPontas",
+        "#VideoParaEmpresas",
+        "#CoberturaDeEventos"
+      ],
+      "id": "2026-12-19_o-que-a-wave-studio-faz",
+      "material_necessario": [
+        "Pedro trabalhando",
+        "frame de empresa",
+        "frame de evento",
+        "bastidor",
+        "resultado final"
+      ],
+      "metricas_principais": [
+        "Profile Visits",
+        "Bio link taps",
+        "Contact button taps",
+        "Shares"
+      ],
+      "objetivo": "deixar a oferta fácil de entender e compartilhar",
+      "pilar": "posicionamento_oferta",
+      "publicar_sem_autorizacao": false,
+      "publico": [
+        "empresas",
+        "eventos",
+        "indicações locais"
+      ],
+      "status": "aguardando_material_e_aprovacao"
+    }
+  ],
+  "periodo": {
+    "cadencia": "terça, quinta e sábado",
+    "fim": "2026-12-19",
+    "inicio": "2026-12-08"
+  }
+}
